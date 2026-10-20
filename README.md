@@ -1,5 +1,3 @@
-## Stuff I've been playing with
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-bento-dark.svg">
